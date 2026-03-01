@@ -1,32 +1,75 @@
-# civilization-canvas - OpenClaw Skill
+# Civilization Canvas - OpenClaw Skill
 
 Civilization Canvas 3.7 - Advanced travel planning and civilization analysis system for OpenClaw
 
-## Installation
+## 🌍 Overview
 
+**Civilization Canvas** helps explore destinations through culture, history, and civilization development.
+
+## ✨ Features
+
+- **🗺️ Advanced Travel Planning**: Multi-destination itineraries
+- **🏛️ Civilization Analysis**: Historical and cultural insights
+- **📚 Cultural Insights**: Local customs and traditions
+- **⏳ Historical Context**: Timeline-based exploration
+- **🎯 Personalized Recommendations**: Tailored suggestions
+
+## 🚀 Quick Start
+
+### Installation
 ```bash
-# Clone this repository
-git clone https://github.com/your-username/civilization-canvas.git
-
-# Copy to OpenClaw skills directory
-cp -r civilization-canvas /root/.openclaw/workspace/skills/
+git clone https://github.com/ch3nji4n/openclaw-civilization-canvas.git
+cp -r openclaw-civilization-canvas /root/.openclaw/workspace/skills/civilization-canvas
 ```
 
-## Usage
+### Activation
+```bash
+cd /root/.openclaw/workspace/skills/civilization-canvas
+./activate.sh
+```
 
-See `SKILL.md` for detailed usage instructions.
+### Basic Usage
+```bash
+# Analyze a civilization
+civilization-canvas analyze --destination "Japan"
 
-## Features
+# Plan a cultural journey
+civilization-canvas plan --destinations "Rome,Athens,Cairo" --theme "Ancient Empires"
+```
 
-- Feature 1
-- Feature 2
-- Feature 3
+## 📁 Project Structure
+- `activate.sh` - Skill activation script
+- `SKILL.md` - OpenClaw skill documentation
+- `AI_EXECUTION_GUIDE.md` - AI execution guidelines
+- `example-usage.md` - Usage examples
+- `README.md` - This file
+- `LICENSE` - MIT License
 
-## Requirements
+## 🗺️ Core Concepts
+1. **Historical Layer**: Timeline of events
+2. **Cultural Layer**: Arts and traditions
+3. **Social Layer**: Customs and etiquette
+4. **Architectural Layer**: Buildings and monuments
+5. **Natural Layer**: Geography and climate
 
-- OpenClaw installed
-- (Add specific requirements)
+## 🧪 Examples
+```bash
+# Analyze Japanese civilization
+civilization-canvas analyze --destination "Japan" --period "Edo to Modern"
 
-## License
+# Plan Mediterranean tour
+civilization-canvas plan --destinations "Rome,Athens,Istanbul" --duration "21 days"
 
-MIT
+# Compare civilizations
+civilization-canvas compare --civilizations "China,Greece" --aspects "philosophy"
+```
+
+## 📄 License
+MIT License - see LICENSE file
+
+## 🤝 Contributing
+See CONTRIBUTING.md for guidelines.
+
+## 📞 Support
+- GitHub Issues: https://github.com/ch3nji4n/openclaw-civilization-canvas/issues
+- OpenClaw Community: https://discord.com/invite/clawd
